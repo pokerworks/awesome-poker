@@ -45,6 +45,7 @@ Maintained by [PokerWorks](https://pokerworks.io) as a community resource. Inclu
 - [PyPokerEngine](https://github.com/ishikota/PyPokerEngine) - Python engine for building, testing, and benchmarking poker agents.
 - [poker-ts](https://github.com/claudijo/poker-ts) - TypeScript table model for running Texas Hold'em games.
 - [clubs](https://github.com/fschlatt/clubs) - Python engine for arbitrary community-card poker variants.
+- [TabletopCardEngine](https://github.com/DigitalAbsurd/TabletopCardEngine) - C# and .NET engine for No-Limit, Pot-Limit and Fixed-Limit Texas Hold'em cash games with side pots, showdown and EF Core persistence, tested by replaying PHH hand histories.
 
 ## Solvers
 
