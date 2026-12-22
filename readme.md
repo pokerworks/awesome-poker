@@ -135,6 +135,7 @@ Maintained by [PokerWorks](https://pokerworks.io) as a community resource. Inclu
 - [Tournament Directors Association Rules](https://www.pokertda.com/poker-tda-rules/) - Widely used tournament poker rules and procedures.
 - [Robert's Rules of Poker](https://www.pagat.com/docs/RobsPkrRulesHome.pdf) - Rule reference for common poker procedures and disputes.
 - [Poker Probability](https://en.wikipedia.org/wiki/Poker_probability) - Probability tables for poker hand frequencies.
+- [Poker Starting Hand Odds](https://github.com/suitedfours/poker-starting-hand-odds) - Preflop and third-street equities for nine games, including Razz, Seven-Card Stud, Big O and 2-7 Triple Draw, as CSV with sample sizes and margins of error.
 
 ## Learning & Education
 
