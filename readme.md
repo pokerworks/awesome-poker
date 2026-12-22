@@ -135,6 +135,7 @@ Maintained by [PokerWorks](https://pokerworks.io) as a community resource. Inclu
 - [Tournament Directors Association Rules](https://www.pokertda.com/poker-tda-rules/) - Widely used tournament poker rules and procedures.
 - [Robert's Rules of Poker](https://www.pagat.com/docs/RobsPkrRulesHome.pdf) - Rule reference for common poker procedures and disputes.
 - [Poker Probability](https://en.wikipedia.org/wiki/Poker_probability) - Probability tables for poker hand frequencies.
+- [Exact Preflop Equity](https://github.com/jjbittenbinder3/exact-preflop-equity) - All-in equity of every Texas Hold'em starting hand against every other (169 by 169) as CSV and JSON, with the C program that counts every board.
 
 ## Learning & Education
 
